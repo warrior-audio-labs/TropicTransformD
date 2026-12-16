@@ -1,0 +1,26 @@
+{
+  "slug": "TropicTransformD",
+  "name": "Tropic Transform D",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Warrior Audio Labs",
+  "author": "Warrior Audio Labs",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/warrior-audio-labs",
+  "pluginUrl": "https://github.com/warrior-audio-labs/TropicTransformD",
+  "manualUrl": "https://github.com/warrior-audio-labs/TropicTransformD",
+  "sourceUrl": "https://github.com/warrior-audio-labs/TropicTransformD",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "TropicTransformD",
+      "name": "Tropic Transform D",
+      "description": "Accessible real-time generative drum gate transformer with eight parts.",
+      "tags": [
+        "Utility",
+        "Sequencer"
+      ]
+    }
+  ]
+}

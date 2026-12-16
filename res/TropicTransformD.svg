@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="243.8mm" height="128.5mm" viewBox="0 0 243.8 128.5">
+<rect width="243.8" height="128.5" fill="#1f2630"/>
+<rect x="0.3" y="0.3" width="243.2" height="127.9" fill="none" stroke="#4a5560"/>
+<text x="121.90" y="4.73" font-family="Arial, sans-serif" font-size="4" fill="#f0f0f0" text-anchor="middle" font-weight="bold">Tropic Transform D</text>
+<text x="13.54" y="6.76" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">Bypass</text>
+<text x="32.17" y="6.76" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">Amount</text>
+<text x="50.79" y="6.76" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">Trigger</text>
+<text x="69.42" y="6.76" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">Prob On</text>
+<text x="88.04" y="6.76" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">Sync Mode</text>
+<text x="111.74" y="6.76" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">Status</text>
+<text x="20.32" y="21.64" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">Part</text>
+<text x="47.41" y="21.64" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">Section</text>
+<text x="18.62" y="36.18" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">Sel 1</text>
+<text x="36.57" y="36.18" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">Sel 2</text>
+<text x="54.52" y="36.18" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">Sel 3</text>
+<text x="72.46" y="36.18" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">Sw</text>
+<text x="90.41" y="36.18" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">K1</text>
+<text x="108.36" y="36.18" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">K2</text>
+<text x="126.30" y="36.18" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">K3</text>
+<text x="144.25" y="36.18" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">K4</text>
+<text x="162.19" y="36.18" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">K5</text>
+<text x="180.14" y="36.18" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">K6</text>
+<text x="198.09" y="36.18" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">K7</text>
+<text x="11.85" y="51.40" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">M1</text>
+<text x="25.40" y="51.40" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">M2</text>
+<text x="38.94" y="51.40" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">M3</text>
+<text x="52.48" y="51.40" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">M4</text>
+<text x="66.03" y="51.40" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">M5</text>
+<text x="79.57" y="51.40" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">M6</text>
+<text x="93.12" y="51.40" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">M7</text>
+<text x="106.66" y="51.40" font-family="Arial, sans-serif" font-size="1.8" fill="#d7dde2" text-anchor="middle">M8</text>
+<text x="10.16" y="63.24" font-family="Arial, sans-serif" font-size="1.6" fill="#d7dde2" text-anchor="middle">G1 In</text>
+<text x="23.70" y="63.24" font-family="Arial, sans-serif" font-size="1.6" fill="#d7dde2" text-anchor="middle">G2 In</text>
+<text x="37.25" y="63.24" font-family="Arial, sans-serif" font-size="1.6" fill="#d7dde2" text-anchor="middle">G3 In</text>
+<text x="50.79" y="63.24" font-family="Arial, sans-serif" font-size="1.6" fill="#d7dde2" text-anchor="middle">G4 In</text>
+<text x="64.34" y="63.24" font-family="Arial, sans-serif" font-size="1.6" fill="#d7dde2" text-anchor="middle">G5 In</text>
+<text x="77.88" y="63.24" font-family="Arial, sans-serif" font-size="1.6" fill="#d7dde2" text-anchor="middle">G6 In</text>
+<text x="91.43" y="63.24" font-family="Arial, sans-serif" font-size="1.6" fill="#d7dde2" text-anchor="middle">G7 In</text>
+<text x="104.97" y="63.24" font-family="Arial, sans-serif" font-size="1.6" fill="#d7dde2" text-anchor="middle">G8 In</text>
+<text x="199.78" y="63.24" font-family="Arial, sans-serif" font-size="1.5" fill="#d7dde2" text-anchor="middle">Amt CV</text>
+<text x="212.65" y="63.24" font-family="Arial, sans-serif" font-size="1.5" fill="#d7dde2" text-anchor="middle">Trig CV</text>
+<text x="225.52" y="63.24" font-family="Arial, sans-serif" font-size="1.5" fill="#d7dde2" text-anchor="middle">Prob CV</text>
+<text x="237.03" y="63.24" font-family="Arial, sans-serif" font-size="1.5" fill="#d7dde2" text-anchor="middle">Sync In</text>
+<text x="10.16" y="90.63" font-family="Arial, sans-serif" font-size="1.6" fill="#d7dde2" text-anchor="middle">G1</text>
+<text x="21.67" y="90.63" font-family="Arial, sans-serif" font-size="1.6" fill="#d7dde2" text-anchor="middle">G2</text>
+<text x="33.18" y="90.63" font-family="Arial, sans-serif" font-size="1.6" fill="#d7dde2" text-anchor="middle">G3</text>
+<text x="44.70" y="90.63" font-family="Arial, sans-serif" font-size="1.6" fill="#d7dde2" text-anchor="middle">G4</text>
+<text x="56.21" y="90.63" font-family="Arial, sans-serif" font-size="1.6" fill="#d7dde2" text-anchor="middle">G5</text>
+<text x="67.72" y="90.63" font-family="Arial, sans-serif" font-size="1.6" fill="#d7dde2" text-anchor="middle">G6</text>
+<text x="79.24" y="90.63" font-family="Arial, sans-serif" font-size="1.6" fill="#d7dde2" text-anchor="middle">G7</text>
+<text x="90.75" y="90.63" font-family="Arial, sans-serif" font-size="1.6" fill="#d7dde2" text-anchor="middle">G8</text>
+<text x="10.16" y="105.84" font-family="Arial, sans-serif" font-size="1.6" fill="#d7dde2" text-anchor="middle">A1</text>
+<text x="21.67" y="105.84" font-family="Arial, sans-serif" font-size="1.6" fill="#d7dde2" text-anchor="middle">A2</text>
+<text x="33.18" y="105.84" font-family="Arial, sans-serif" font-size="1.6" fill="#d7dde2" text-anchor="middle">A3</text>
+<text x="44.70" y="105.84" font-family="Arial, sans-serif" font-size="1.6" fill="#d7dde2" text-anchor="middle">A4</text>
+<text x="56.21" y="105.84" font-family="Arial, sans-serif" font-size="1.6" fill="#d7dde2" text-anchor="middle">A5</text>
+<text x="67.72" y="105.84" font-family="Arial, sans-serif" font-size="1.6" fill="#d7dde2" text-anchor="middle">A6</text>
+<text x="79.24" y="105.84" font-family="Arial, sans-serif" font-size="1.6" fill="#d7dde2" text-anchor="middle">A7</text>
+<text x="90.75" y="105.84" font-family="Arial, sans-serif" font-size="1.6" fill="#d7dde2" text-anchor="middle">A8</text>
+<text x="230.26" y="105.84" font-family="Arial, sans-serif" font-size="1.6" fill="#d7dde2" text-anchor="middle">Sync Out</text>
+</svg>
