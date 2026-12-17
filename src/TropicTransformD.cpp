@@ -43,14 +43,17 @@ enum PoolField {
 
 struct TTDPoolKnobQuantity : ParamQuantity {
 	int slot = 1;
+	std::string getLabel() override;
 	std::string getDisplayValueString() override;
 };
 struct TTDPoolSelectQuantity : ParamQuantity {
 	int slot = 1;
+	std::string getLabel() override;
 	std::string getDisplayValueString() override;
 	void setDisplayValueString(std::string s) override;
 };
 struct TTDPoolSwitchQuantity : ParamQuantity {
+	std::string getLabel() override;
 	std::string getDisplayValueString() override;
 	void setDisplayValueString(std::string s) override;
 };
@@ -824,6 +827,50 @@ static std::string ttdPoolDisplay(TropicTransformD* m, int field, float v) {
 	}
 }
 
+static std::string ttdPoolFieldLabel(int field, int kind, int slot) {
+	switch (field) {
+		case TTD_REPEATS: return "Echo repeats";
+		case TTD_DECAY: return "Echo decay percent";
+		case TTD_VARREP: return "Echo variation repeats";
+		case TTD_DENSITY: return "Thin density percent";
+		case TTD_OFFSETMS: return "Flam offset milliseconds";
+		case TTD_RATEHZ: return "Roll rate hertz";
+		case TTD_STEPS: return "Euclidean steps";
+		case TTD_HITS: return "Euclidean hits";
+		case TTD_ROTATE: return "Euclidean rotate";
+		case TTD_VARHITS: return "Euclidean variation hits";
+		case TTD_AMOUNT: return "Part amount percent";
+		case TTD_CHOE: return "Choke group";
+		case TTD_GATEWIDTH: return "Gate width mode";
+		case TTD_ACCDECAY: return "Accent decay percent";
+		case TTD_DURBARS: return "Timeline duration bars";
+		case TTD_EXPIRY: return "Timeline on expiry";
+		case TTD_TARGET: return "Timeline target transform";
+		case TTD_TRANSSEL: return "Transform type";
+		default: break;
+	}
+	if (kind == 1) return string::f("Editor selector %d (not applicable)", slot);
+	if (kind == 2) return "Editor switch (not applicable)";
+	return string::f("Editor control %d (not applicable)", slot);
+}
+std::string TTDPoolKnobQuantity::getLabel() {
+	auto* m = dynamic_cast<TropicTransformD*>(module);
+	if (!m) return string::f("Editor control %d", slot);
+	int f = m->poolField(m->curSection, m->parts[m->curPart].transform, 0, slot);
+	return ttdPoolFieldLabel(f, 0, slot);
+}
+std::string TTDPoolSelectQuantity::getLabel() {
+	auto* m = dynamic_cast<TropicTransformD*>(module);
+	if (!m) return string::f("Editor selector %d", slot);
+	int f = m->poolField(m->curSection, m->parts[m->curPart].transform, 1, slot);
+	return ttdPoolFieldLabel(f, 1, slot);
+}
+std::string TTDPoolSwitchQuantity::getLabel() {
+	auto* m = dynamic_cast<TropicTransformD*>(module);
+	if (!m) return "Editor switch";
+	int f = m->poolField(m->curSection, m->parts[m->curPart].transform, 2, 1);
+	return ttdPoolFieldLabel(f, 2, 1);
+}
 std::string TTDPoolKnobQuantity::getDisplayValueString() {
 	auto* m = dynamic_cast<TropicTransformD*>(module);
 	if (!m) return "Not applicable";
